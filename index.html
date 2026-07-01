@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adote um Pet</title>
+    <meta
+      name="description"
+      content="Encontre seu novo melhor amigo e transforme a vida de um animal através da adoção responsável."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar">
+        <a class="brand" href="#">Adote um Pet</a>
+        <div class="nav-links">
+          <a href="#pets">Pets</a>
+          <a href="#como-adotar">Como adotar</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">Adoção responsável</p>
+          <h1>Seu próximo melhor amigo está esperando por você.</h1>
+          <p class="subtitle">
+            Dê um lar seguro, carinho e uma segunda chance para animais que merecem amor.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#pets">Ver pets disponíveis</a>
+            <a class="btn btn-secondary" href="#como-adotar">Como funciona</a>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Resumo de adoção">
+          <h3>+300 adoções realizadas</h3>
+          <p>Mais de 90% dos pets adotados recebem acompanhamento pós-adoção.</p>
+          <ul>
+            <li>✔️ Castração e vacina</li>
+            <li>✔️ Orientação para adaptação</li>
+            <li>✔️ Acompanhamento contínuo</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="stats">
+        <div>
+          <strong>1.200+</strong>
+          <span>famílias acolhidas</span>
+        </div>
+        <div>
+          <strong>98%</strong>
+          <span>de satisfação</span>
+        </div>
+        <div>
+          <strong>24h</strong>
+          <span>para responder sua solicitação</span>
+        </div>
+      </section>
+
+      <section id="pets" class="section">
+        <div class="section-header">
+          <p class="eyebrow">Pets para adoção</p>
+          <h2>Conheça alguns dos nossos amigos</h2>
+        </div>
+
+        <div class="pet-grid">
+          <article class="pet-card">
+            <div class="pet-emoji">🐱</div>
+            <h3>Mia</h3>
+            <p>Pequena, carinhosa e muito curiosa. Perfeita para apartamentos.</p>
+            <span>Idade: 2 anos</span>
+          </article>
+          <article class="pet-card">
+            <div class="pet-emoji">🐶</div>
+            <h3>Thor</h3>
+            <p>Brincalhão e protetor, adora correr e fazer companhia.</p>
+            <span>Idade: 3 anos</span>
+          </article>
+          <article class="pet-card">
+            <div class="pet-emoji">🐰</div>
+            <h3>Luna</h3>
+            <p>Calma e muito afetuosa, ideal para quem busca um pet tranquilo.</p>
+            <span>Idade: 1 ano</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="como-adotar" class="section section-alt">
+        <div class="section-header">
+          <p class="eyebrow">Como adotar</p>
+          <h2>Passo a passo simples e seguro</h2>
+        </div>
+
+        <div class="steps">
+          <div class="step-card">
+            <h3>1. Escolha</h3>
+            <p>Veja os pets disponíveis e encontre aquele que combina com seu estilo de vida.</p>
+          </div>
+          <div class="step-card">
+            <h3>2. Converse</h3>
+            <p>Fale com nossa equipe para entender melhor o perfil do animal e suas necessidades.</p>
+          </div>
+          <div class="step-card">
+            <h3>3. Acolha</h3>
+            <p>Complete a visita e receba orientações para a chegada do novo integrante da família.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <p class="eyebrow">Depoimentos</p>
+          <h2>Quem adotou, conta</h2>
+        </div>
+
+        <div class="testimonial-grid">
+          <blockquote>
+            "Adotar foi a melhor decisão da nossa vida. O Pedro se tornou um membro da família em poucos dias."
+            <cite>— Ana e João</cite>
+          </blockquote>
+          <blockquote>
+            "O processo foi acolhedor, claro e super organizado. A equipe nos guiou em cada etapa."
+            <cite>— Carolina</cite>
+          </blockquote>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contato" class="footer">
+      <h2>Pronto para dar uma nova chance?</h2>
+      <p>Entre em contato e descubra qual pet combina com você.</p>
+      <a class="btn btn-primary" href="mailto:contato@adoteumpet.com.br">Fale conosco</a>
+      <p class="copyright">© <span id="year"></span> Adote um Pet. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
